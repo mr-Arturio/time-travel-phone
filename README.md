@@ -5,7 +5,8 @@
 _An old rotary desk phone brought back to life with a Raspberry Pi and modern speech AI.
 Lift the handset, dial a number, and famous person answers your call. You ask a question; he thinks, then replies out loud in a character._ <br>
 ___
-**[Hardware Instruction](./docs/Hardware.md)**
+**[Hardware Instruction](./docs/Hardware.md)** <br>
+**[Video Presentation](https://www.youtube.com/watch?v=oI6jgc8CITo)**
 
 >### ⚠️ Content disclaimer
 > **Historical names are used in an educational, fictional context.**<br>

@@ -30,7 +30,7 @@ _This is my “from-zero” logbook for turning a Northern Telecom rotary phone 
 <img src="./SoundCard.jpg" alt="Raspberry Pi 4B Starter Kit" width="200" style="margin:10px 0 20px 0;"/>
 - Erbuds with mic and jack
 
-Tools (what I actually used):
+### Tools (what I actually used):
 - Digital Multimeter<br>
 <img src="./Multimeter.jpg" alt="Raspberry Pi 4B Starter Kit" width="350" style="margin:10px 0 20px 0;"/>
 - Screwdriver, nippers, pliers, small multitool (for cleaning wire ends)
